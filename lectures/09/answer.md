@@ -4,7 +4,7 @@
 
 ## 使った環境
 
-- 使った環境：open-quri（dev container 内で `pnpm dev`、インデックスは `aie-index-gemini.zip`）
+- 使った環境：open-quri（手元のパソコン。dev container 内で `pnpm dev`、インデックスは `aie-index-gemini.zip`）
 - 使ったモデル（open-quri のとき。トレースの `[versions]` の `model=`）：`gemini-3.5-flash-lite`
 
 ## 質問と判定
